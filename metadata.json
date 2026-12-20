@@ -1,0 +1,6 @@
+{
+  "name": "สกอร์ชีทวอลเลย์บอลดิจิทัล",
+  "description": "เว็บแอปบันทึกคะแนนวอลเลย์บอลมาตรฐาน FIVB สำหรับโค้ชและผู้บันทึกคะแนนข้างสนาม รองรับมือถือและแท็บเล็ต",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
